@@ -6,7 +6,7 @@ Got a Kindle with a dead spot or pressure mark on the screen? This tool lays you
 
 ## How it works
 
-Normal Kindle books are reflowable: the Kindle decides where each line goes, so you can't keep text away from one fixed spot. This app instead renders the book into pages sized exactly to your Kindle's screen, with a blank area where the damage is. The result is a PDF that you copy to the Kindle.
+Normal Kindle books are reflowable: the Kindle decides where each line goes, so you can't keep text away from one fixed spot. This app instead renders the book into pages sized exactly to your Kindle's screen, with a blank area where the damage is. The result is a PDF that you copy to your Kindle.
 
 <img src="docs/sample-page.png" width="300" alt="Sample page with text flowing around the bottom-right spot">
 
