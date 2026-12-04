@@ -1,6 +1,6 @@
 # Kindle Spot Fixer
 
-Got a Kindle with a dead spot or pressure mark on the screen? This tool lays your ebooks out so the text **flows around the damaged area**, so you can keep reading on an old Kindle instead of throwing it away
+Got a Kindle with a dead spot or pressure mark on the screen? This tool lays your ebooks out so the text **flows around the damaged area**, so you can keep reading on an old Kindle instead of throwing it away.
 
 ![App screenshot](docs/screenshot.png)
 
